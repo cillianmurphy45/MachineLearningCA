@@ -1,2 +1,4 @@
 rover_image_classification/mer-labeled-data-set-v1.1.0/images
 .venv
+
+model_results*.h5
