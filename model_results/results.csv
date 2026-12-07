@@ -8,3 +8,5 @@ model,test_loss,test_acc
 MobileNetV2,0.17392389476299286,0.9307817816734314
 model,test_loss,test_acc
 MobileNetV2,0.17485150694847107,0.9295955300331116
+model,test_loss,test_acc
+MobileNetV2,0.17498701810836792,0.9291642308235168
